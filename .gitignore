@@ -1,0 +1,15 @@
+# 打包中间产物，不入库
+_work/
+_test/
+dist/
+build_test_log.txt
+
+# 依赖（这个技能本身没有运行期依赖，防误提交）
+node_modules/
+
+# 备份与临时
+*.bak.*
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db

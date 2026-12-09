@@ -1,0 +1,9 @@
+# 换行符约定：脚本类文件在 Windows 上也保持 LF，避免 Git Bash / npm 解析异常
+* text=auto
+*.sh   text eol=lf
+*.mjs  text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.ps1  text eol=crlf
+*.cmd  text eol=crlf
